@@ -5,7 +5,7 @@
 
 ![Valorant Clip Sorter Showcase](./assets/cover_16x9.png)
 
-[![支付宝 SkillPay 获取](https://img.shields.io/badge/支付宝%20SkillPay-立即获取%20Skill-1677FF?style=for-the-badge&logo=alipay&logoColor=white)](https://skillpay.alipay.com/)
+[![支付宝 SkillPay 获取](https://img.shields.io/badge/支付宝%20SkillPay-立即购买%20Skill-1677FF?style=for-the-badge&logo=alipay&logoColor=white)](https://skillpay.alipay.com/public/hush-ai)
 [![Platform](https://img.shields.io/badge/Platform-macOS%20Apple%20Silicon-0ea5e9?style=for-the-badge)](#运行环境)
 [![Editor](https://img.shields.io/badge/剪映专业版-60fps%20无缝协同-10b981?style=for-the-badge)](#核心能力)
 
@@ -21,10 +21,10 @@
 
 ## 💳 如何获取与购买（支付宝 SkillPay 官方正版）
 
-本仓库仅作为 **官方功能展示页、宣传视频与购买引导页**，不含源码文件。完整可运行的 Skill 安装包已正式上架至 **支付宝 SkillPay 官方平台**：
+本仓库仅作为 **官方功能展示页、宣传视频与购买引导页**，不含源码文件。完整可运行的 Skill 安装包已正式上架至 **支付宝 SkillPay 官方主页（hush-ai）**：
 
-1. **打开支付宝 SkillPay**：👉 **[https://skillpay.alipay.com/](https://skillpay.alipay.com/)**
-2. **搜索关键词**：`valorant-clip-sorter` 或 `无畏契约高光自动切片`
+1. **直达支付宝 SkillPay 购买页**：👉 **[https://skillpay.alipay.com/public/hush-ai](https://skillpay.alipay.com/public/hush-ai)**
+2. **找到商品**：`Valorant Clip Sorter`（无畏契约高光自动切片与多维归类）
 3. **支付宝扫码购买 / 体验**：付款后由 SkillPay 官方安全交付，支持在 **Claude Code / Antigravity / Cursor / Codex / 通义千问办公** 等主流 AI 客户端中直接启用。
 
 详细购买步骤、安装配置与常见问题请查看 👉 **[支付宝 SkillPay 购买与使用指南 (`BUY_ON_SKILLPAY.md`)](./BUY_ON_SKILLPAY.md)**

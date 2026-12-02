@@ -6,8 +6,8 @@
 
 ## 第一步：在支付宝 SkillPay 获取正版 Skill
 
-1. 访问支付宝官方 Skill 交易平台：**https://skillpay.alipay.com/**
-2. 在平台搜索 **`valorant-clip-sorter`** 或 **`无畏契约高光自动切片`**
+1. 直达创作者官方主页：**[https://skillpay.alipay.com/public/hush-ai](https://skillpay.alipay.com/public/hush-ai)**
+2. 在主页中选择 **`Valorant Clip Sorter`（无畏契约高光自动切片与多维归类）**
 3. 使用手机支付宝扫码确认购买（由支付宝 SkillPay 官方担保交易与安全交付）。
 
 ---
